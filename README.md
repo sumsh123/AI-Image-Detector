@@ -37,6 +37,4 @@ Built using Python, YOLOv8, and Streamlit, the application provides an interacti
 | Pillow | Image processing |
 | CSS | Custom interface styling |
 
----
 
-## Project Structure
